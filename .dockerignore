@@ -1,0 +1,21 @@
+# Version control
+.git
+.gitignore
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies & build outputs
+node_modules/
+__pycache__/
+dist/
+build/
+.venv/
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
